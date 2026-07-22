@@ -1,0 +1,11 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "TouchWise",
+  "description": "A bright, elegant, and accessibility-first senior-friendly digital literacy simulator and companion, designed with reassuring touch targets and patient real-time guidance.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
